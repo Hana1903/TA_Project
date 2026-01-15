@@ -1,0 +1,52 @@
+/* .partner-list {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.kartu-partner {
+  width: 20%;
+  margin: 0 auto;
+}
+
+.kartu-partner img {
+  width: 150px;
+  border-radius: 50%;
+} */
+
+.partners-table {
+  overflow-x: auto;
+}
+
+table {
+  border: 1px solid #364f6b;
+  width: 100%;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+}
+
+.sayuran-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sayuran-img {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;        /* biar gambar tidak mengecil */
+}
+
+.nutrisi-badge {
+  color: rgb(0, 0, 0);
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+
+
